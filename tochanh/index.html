@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tốc Hành Garage-Sửa xe máy lấy ngay</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- HOAN_THIEN (Mục 4.1, 4.4): viewport, title, liên kết css/style.css -->
+</head>
+<body>
+  <header class="site-header"> <!-- doi thanh header -->
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Tốc Hành Garage</a>
+      <nav class="main-nav"> <!-- doi thanh nav -->
+        <ul>
+          <li><a href="index.html#dich-vu">Dịch vụ</a></li>
+          <li><a href="index.html#bang-gia">Bảng giá</a></li>
+          <li><a href="dat-lich.html">Đặt lịch</a></li>
+        </ul>
+      </nav>
+      <a class="hotline" href="tel:19006789">Hotline: 1900 6789</a>
+    </div>
+  </header>
+
+  <main class="container"> <!-- doi thanh main -->
+    <div class="hero">
+      <img class="hero-img" src="images/hero.jpg" alt="Ảnh giới thiệu Tốc Hành Garage" width="640" height="420">
+      <div class="hero-text">
+        <h1>Sửa nhanh, lấy ngay trong ngày</h1>
+        <p>Thợ tay nghề cao, phụ tùng chính hãng, bảo hành 3 tháng.</p>
+        <a class="btn" href="#dich-vu">Đặt lịch sửa</a>
+      </div>
+    </div>
+
+    <section id="dich-vu">
+      <h2 class="section-title">Dịch vụ</h2>
+      <div class="card-list">
+        <article class="card">
+          <span class="badge">Bảo hành</span>
+          <img src="images/dich-vu-1.jpg" alt="Thay nhớt" width="600" height="400">
+          <h3>Thay nhớt</h3>
+          <p>Nhớt chính hãng, kiểm tra lọc gió.</p>
+          <div class="card-meta">
+            <span>15 phút</span>
+            <span>từ 90.000đ</span>
+          </div>
+        </article>
+        <article class="card">
+          <span class="badge">Bảo hành</span>
+          <img src="images/dich-vu-2.jpg" alt="Bảo dưỡng" width="600" height="400">
+          <h3>Bảo dưỡng</h3>
+          <p>Vệ sinh nồi, bugi, phanh.</p>
+          <div class="card-meta">
+            <span>60 phút</span>
+            <span>từ 250.000đ</span>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/dich-vu-3.jpg" alt="Vá lốp" width="600" height="400">
+          <h3>Vá lốp</h3>
+          <p>Vá nhanh, bơm khí ni-tơ.</p>
+          <div class="card-meta">
+            <span>10 phút</span>
+            <span>30.000đ</span>
+          </div>
+        </article>
+        <article class="card">
+          <span class="badge">Bảo hành</span>
+          <img src="images/dich-vu-4.jpg" alt="Thay ắc quy" width="600" height="400">
+          <h3>Thay ắc quy</h3>
+          <p>Ắc quy khô, bảo hành 12 tháng.</p>
+          <div class="card-meta">
+            <span>15 phút</span>
+            <span>từ 450.000đ</span>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/dich-vu-5.jpg" alt="Sửa phanh" width="600" height="400">
+          <h3>Sửa phanh</h3>
+          <p>Thay má phanh, chỉnh dây.</p>
+          <div class="card-meta">
+            <span>30 phút</span>
+            <span>từ 80.000đ</span>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/dich-vu-6.jpg" alt="Rửa xe" width="600" height="400">
+          <h3>Rửa xe</h3>
+          <p>Rửa bọt tuyết, lau khô.</p>
+          <div class="card-meta">
+            <span>20 phút</span>
+            <span>40.000đ</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="bang-gia">
+      <!-- HOAN_THIEN (Mục 4.1, 4.2): tiêu đề "Bảng giá" và bảng -->
+       <h2 class="section-title">Bảng giá</h2>
+       <table>
+        <caption>Bảng giá sửa chữa </caption>
+        <thead>
+          <tr>
+            <th scope="col">Hạng mục</th>
+            <th scope="col">Loại xe </th>
+            <th scope="col">Giá (đồng)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td rowspan="2">Thay nhớt</td>
+            <td>Xe số</td>
+            <td>90.000</td>
+          </tr>
+          <tr>
+            <td>Xe ga</td>
+            <td>120.000</td>
+          </tr>
+          <tr>
+            <td rowspan="2">Bảo dưỡng</td>
+            <td>Xe số</td>
+            <td>250.000</td>
+          </tr>
+          <tr>
+            <td>Xe ga</td>
+            <td>350.000</td>
+          </tr>
+          <tr>
+            <td>Vá lốp</td>
+            <td>Mọi loại xe</td>
+            <td>30.000</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="3">Bảo hành 3 thánh cho mọi hạng mục</td>
+          </tr>
+        </tfoot>
+       </table>
+    </section>
+  </main>
+
+  <footer class="site-footer"> <!-- doi thanh footer -->
+    <div class="container footer-inner">
+        <div class="footer-col">
+          <h3>Tốc Hành Garage</h3>
+          <p>Tốc Hành Garage – 88 Giải Phóng, Hà Nội</p>
+        </div>
+        <div class="footer-col">
+          <h3>Liên hệ</h3>
+          <p><a href="https://www.facebook.com/tochanh.demo" target="_blank" rel="noopener" >Facebook Tốc Hành Garage</a></p>
+        </div>
+        <div class="footer-col">
+          <h3>Bản tin</h3>
+          <!-- HOAN_THIEN (Mục 4.3): bổ sung method, action, for, name -->
+          <form class="newsletter" method="post" action="dang-ky-tin.html">
+            <label for="email-tin">Nhận ưu đãi qua email</label>
+            <input type="email" id="email-tin" name="email" placeholder="email@vidu.com">
+            <button type="submit">Đăng ký</button>
+          </form>
+        </div>
+    </div>
+  </footer>
+</body>
+</html>
