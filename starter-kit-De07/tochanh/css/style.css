@@ -1,0 +1,380 @@
+/* Tốc Hành Garage – style.css. Viết tại các chỗ HOAN_THIEN, sửa tại SUA_LOI. Phần "Có sẵn" không cần sửa. */
+
+/* ===== Mục 4.5: box-sizing cho mọi phần tử ===== */
+/* HOAN_THIEN */
+
+/* ===== Mục 4.4: định dạng chung ===== */
+* {
+  box-sizing: border-box;
+}
+
+
+
+
+
+
+
+
+body {
+  margin: 0;
+  /* HOAN_THIEN: font-family, color, line-height, background-color */
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2937;
+  line-height: 1.6;
+  background-color: #fff7ed;
+}
+
+h1 {
+  /* HOAN_THIEN */
+  color: #ea580c;
+  font-size: 2.25rem;
+}
+
+.main-nav a {
+  /* HOAN_THIEN */
+  color: #1f2937;
+  list-style: none;
+}
+
+/* SUA_LOI (Mục 4.4): 3 quy tắc dưới đây đang không cho kết quả như yêu cầu */
+.section-title {
+  color: #ea580c;
+  font-size: 1.75rem;
+}
+
+#dich-vu .btn {
+  display: #555555;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.5rem 1.25rem;
+  border-radius: 4px;
+  background-color: #ea580c;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+
+
+.logo {
+  color: #1f2937;
+  font-size: 1.625rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* ===== Mục 4.5: Box Model và Position ===== */
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card {
+  flex-basis: 100%;
+  /* HOAN_THIEN */
+  padding: 1rem;
+  border: 1px solid #fed7aa;
+  border-radius: 4px;
+  background-color: #ffffff;
+  position: relative;
+
+}
+
+.badge {
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  background-color: #1f2937;
+  color: #ffffff;
+  font-size: 0.875rem;
+  font-weight: 700;
+  /* HOAN_THIEN */
+  position: absolute;
+
+}
+
+.site-header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #fed7aa;
+  /* HOAN_THIEN */
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* ===== Mục 4.6: Flexbox ===== */
+
+.header-inner {
+  padding: 0.75rem 0;
+  /* HOAN_THIEN */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.main-nav ul {
+  /* HOAN_THIEN */
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.card-list {
+  /* HOAN_THIEN */
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+.hero {
+  /* HOAN_THIEN */
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.hero-text {
+  /* HOAN_THIEN */
+  flex: 1;
+}
+
+.hero-img {
+  /* HOAN_THIEN */
+  width: 45%;
+  height: auto;
+}
+
+/* ===== Có sẵn: bảng, form, chân trang, trang trí (không chấm điểm, không cần sửa) ===== */
+
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.footer-col {
+  flex: 1 1 220px;
+}
+
+.card-meta {
+  display: flex;
+  justify-content: space-between;
+}
+
+img {
+  display: block;
+}
+
+.card img {
+  border-radius: 6px;
+}
+
+.card h3 {
+  margin: 0.75rem 0 0.25rem;
+}
+
+.card p {
+  margin: 0 0 0.75rem;
+}
+
+.section-title {
+  margin: 2rem 0 1rem;
+}
+
+.hero {
+  padding: 2rem 0;
+}
+
+.hero-img {
+  border-radius: 12px;
+}
+
+.hotline {
+  color: #1f2937;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+}
+
+th,
+td {
+  padding: 0.5rem;
+  border: 1px solid #fed7aa;
+  text-align: left;
+}
+
+#bang-gia {
+  overflow-x: auto;
+}
+
+caption {
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.repair-form label {
+  display: inline-block;
+  min-width: 9rem;
+}
+
+.repair-form input[type="radio"] + label,
+.repair-form input[type="checkbox"] + label {
+  min-width: 0;
+  margin-right: 1rem;
+}
+
+.repair-form input,
+.repair-form select,
+.repair-form textarea {
+  padding: 0.375rem 0.5rem;
+}
+
+.repair-form input[type="text"],
+.repair-form input[type="tel"],
+.repair-form textarea {
+  width: 22rem;
+  max-width: 100%;
+}
+
+.site-footer {
+  margin-top: 2rem;
+  padding: 1.5rem 0;
+  background-color: #1f2937;
+  color: #ffffff;
+}
+
+.site-footer a {
+  color: #ffffff;
+}
+
+.site-footer h3 {
+  margin-top: 0;
+}
+
+.newsletter input {
+  padding: 0.375rem 0.5rem;
+  margin: 0.25rem 0;
+}
+
+.site-header {
+  border-top: 4px solid #ea580c;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.card {
+  box-shadow: 0 6px 18px rgba(234, 88, 12, 0.15);
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  margin-top: 0.5rem;
+  border-radius: 2px;
+  background-color: #1f2937;
+}
+
+thead th {
+  background-color: #ea580c;
+  color: #ffffff;
+}
+
+tbody th {
+  background-color: rgba(234, 88, 12, 0.08);
+}
+
+tfoot td {
+  font-style: italic;
+  background-color: rgba(234, 88, 12, 0.05);
+}
+
+.repair-form {
+  max-width: 760px;
+  padding: 1.5rem;
+  border-radius: 14px;
+  background-color: #ffffff;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.repair-form button[type="submit"] {
+  padding: 0.625rem 1.5rem;
+  border: 0;
+  border-radius: 999px;
+  background-color: #ea580c;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+/* ===== Mục 4.7 (Pha 2): Responsive, mobile-first ===== */
+/* PHA_2 */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.header-inner {
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.hero {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.hero-img {
+  width: 100%;
+}
+
+/* Bổ sung phần còn thiếu để khối thẻ khớp ảnh mẫu */
+.card-list {
+  display: flex;
+  gap: 1rem;
+}
+
+.badge {
+  top: 0;
+  left: 0;
+}
+
+.main-nav a {
+  text-decoration: none;
+}
+
+/* Từ 768px: 2 thẻ mỗi hàng, hero cùng hàng */
+@media (min-width: 768px) {
+  .header-inner {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .hero {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .hero-img {
+    width: 45%;
+  }
+
+  .card {
+    flex-basis: 48%;
+  }
+}
+
+/* Từ 1024px: 3 thẻ mỗi hàng */
+@media (min-width: 1024px) {
+  .card {
+    flex-basis: 31%;
+  }
+}
